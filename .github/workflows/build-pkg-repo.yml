@@ -24,9 +24,9 @@ jobs:
       - name: Build pkg(8) repo on FreeBSD 15.x
         uses: vmactions/freebsd-vm@v1
         with:
-          release: 15.0-RELEASE
+          release: 15.1
           usesh: true
-          env: THZ_SIGNING_KEY
+          envs: THZ_SIGNING_KEY
           run: |
             pkg bootstrap -y
             chmod +x scripts/build-repo.sh
