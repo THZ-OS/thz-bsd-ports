@@ -1,0 +1,18 @@
+name: thz-bsd-release
+version: 15.1.0
+origin: sysutils/thz-bsd-release
+comment: THZ-BSD Native release metadata and channel markers
+arch: FreeBSD:15:amd64
+www: https://github.com/lucasmrthomaz/thz-bsd-ports
+maintainer: lucas@thz-bsd.org
+prefix: /usr/local
+desc: <<EOD
+Official release metadata package for THZ-BSD Native (FreeBSD 15.1-RELEASE + Cyber Dark).
+EOD
+files: {
+  /usr/local/etc/thz-release: {
+    uname: root,
+    gname: wheel,
+    perm: 0644
+  }
+}
