@@ -3,7 +3,7 @@ version: 15.1.0
 origin: sysutils/thz-bsd-release
 comment: THZ-BSD Native release metadata and channel markers
 arch: FreeBSD:15:amd64
-www: https://github.com/lucasmrthomaz/thz-bsd-ports
+www: https://github.com/THZ-OS/thz-bsd-ports
 maintainer: lucas@thz-bsd.org
 prefix: /usr/local
 desc: <<EOD

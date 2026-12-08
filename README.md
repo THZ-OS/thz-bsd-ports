@@ -4,15 +4,15 @@ Repositório oficial de pacotes overlay e servidor de atualização estático do
 
 ## URLs do Mirror
 
-- **Canal `stable`:** `https://lucasmrthomaz.github.io/thz-bsd-ports/FreeBSD:15:amd64/stable`
-- **Canal `rolling`:** `https://lucasmrthomaz.github.io/thz-bsd-ports/FreeBSD:15:amd64/rolling`
-- **Manifesto de release:** `https://lucasmrthomaz.github.io/thz-bsd-ports/FreeBSD:15:amd64/release-manifest.json`
+- **Canal `stable`:** `https://thz-os.github.io/thz-bsd-ports/FreeBSD:15:amd64/stable`
+- **Canal `rolling`:** `https://thz-os.github.io/thz-bsd-ports/FreeBSD:15:amd64/rolling`
+- **Manifesto de release:** `https://thz-os.github.io/thz-bsd-ports/FreeBSD:15:amd64/release-manifest.json`
 
 ## Configuração no Cliente (`/usr/local/etc/pkg/repos/THZ-BSD.conf`)
 
 ```ucl
 THZ-BSD: {
-  url: "https://lucasmrthomaz.github.io/thz-bsd-ports/${ABI}/stable",
+  url: "https://thz-os.github.io/thz-bsd-ports/${ABI}/stable",
   mirror_type: "none",
   enabled: yes,
   priority: 100
